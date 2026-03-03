@@ -1,8 +1,8 @@
 <?php
 
-use App\Http\Controllers\POSTController;
+use App\Http\Controllers\PostController;
 
-Route::resource('posts', POSTController::class);
+Route::resource('posts', PostController::class);
 Route::get('/', function () {
-    return view('/posts/index');
+    return view('posts.index');
 });
